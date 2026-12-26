@@ -1,0 +1,14 @@
+Fusion: 5 + 8 = 13
+Fusion: 12 + 13 = 25
+Fusion: 15 + 20 = 35
+Fusion: 25 + 35 = 60
+Fusion: 40 + 60 = 100
+A  40  0
+B  20  111
+C  15  110
+D  12  100
+E   8  1011
+F   5  1010
+Longitud media: 2.3300 bits/simbolo
+Entropia      : 2.2784 bits/simbolo
+Codigo fijo   : 3.0000 bits/simbolo

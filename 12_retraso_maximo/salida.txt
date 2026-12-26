@@ -1,0 +1,4 @@
+Orden de llegada: P1(0) P2(1) P3(0) P4(7) P5(3) P6(4) -> maximo 7
+Menor duracion  : P5(0) P2(0) P4(0) P6(0) P1(4) P3(2) -> maximo 4
+Menor holgura   : P2(0) P4(0) P1(0) P3(0) P5(3) P6(4) -> maximo 4
+Menor plazo     : P2(0) P4(0) P1(0) P5(0) P6(0) P3(2) -> maximo 2

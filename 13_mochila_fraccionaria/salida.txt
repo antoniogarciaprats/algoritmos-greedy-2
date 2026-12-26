@@ -1,0 +1,7 @@
+Canela    4 de  4 kg (16.00 eur/kg) =  64.00 eur
+Vainilla  5 de  5 kg (14.00 eur/kg) =  70.00 eur
+Cacao     8 de  8 kg (12.00 eur/kg) =  96.00 eur
+Nueces   10 de 10 kg ( 9.00 eur/kg) =  90.00 eur
+Arroz     8 de 20 kg ( 3.00 eur/kg) =  24.00 eur
+Peso cargado: 35 kg
+Valor total: 344.00 eur

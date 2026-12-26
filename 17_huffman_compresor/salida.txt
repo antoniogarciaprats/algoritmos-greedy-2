@@ -1,0 +1,5 @@
+Original   : 46 bytes
+Comprimido : 173 bits -> 22 bytes
+Hexadecimal: f6ba7d0d583fd763a8f25decf33b215e05fe22a91458
+Recuperado : los algoritmos voraces deciden sin mirar atras
+Resultado  : identico

@@ -1,0 +1,3 @@
+Caso 1 (capacidad 10) : voraz 30, corregido 30, optimo 40
+Caso 2 (capacidad 100): voraz 2, corregido 100, optimo 100
+Caso 3 (capacidad 20) : voraz 99, corregido 99, optimo 101

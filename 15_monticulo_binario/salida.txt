@@ -1,0 +1,7 @@
+Construido : 3 8 21 14 35 29 42 17
+Insertar 5 : 3 5 21 8 35 29 42 17 14
+Extraer    : 3
+Queda      : 5 8 21 14 35 29 42 17
+Extraer    : 5
+Vaciado    : 5 8 14 17 21 29 35 42
+Contraste con la biblioteca: correcto

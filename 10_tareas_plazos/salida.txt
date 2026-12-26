@@ -1,0 +1,9 @@
+T3 (plazo 2, beneficio 55) -> hueco 2
+T1 (plazo 3, beneficio 45) -> hueco 3
+T6 (plazo 2, beneficio 40) -> hueco 1
+T7 (plazo 1, beneficio 35) -> rechazada
+T2 (plazo 1, beneficio 30) -> rechazada
+T4 (plazo 3, beneficio 25) -> rechazada
+T5 (plazo 5, beneficio 15) -> hueco 5
+Plan: 1:T6 2:T3 3:T1 5:T5
+Beneficio total: 155
